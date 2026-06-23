@@ -1,0 +1,18 @@
+# Compiled class files
+bin/
+*.class
+
+# macOS junk files
+.DS_Store
+
+# IDE-specific files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Course-provided dependency jars (not original work; see README for setup instructions)
+# Uncomment if you don't want to commit these:
+# lib/*.jar
